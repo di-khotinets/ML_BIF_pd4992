@@ -1,0 +1,13 @@
+W ramach projektu opracowano model regresyjny Random Forest Regressor, którego zadaniem było prognozowanie poziomu ekspresji genu na podstawie informacji o mutacjach DNA. Model został dobrany prawidłowo, ponieważ jest przeznaczony do rozwiązywania zadań regresyjnych i dobrze radzi sobie z danymi zawierającymi zarówno cechy liczbowe, jak i kategoryczne.
+
+Pomimo właściwego wyboru modelu uzyskane wyniki nie były zadowalające. Wartość współczynnika R2 była ujemna, co oznacza, że model nie był w stanie dobrze przewidzieć poziomu ekspresji genu i osiągnął wyniki gorsze niż prosty model przewidujący wartość średnią. Na podstawie uzyskanych wyników można stwierdzić, że model nie był wystarczająco skuteczny dla danego zbioru danych.
+
+Analiza istotności cech wykazała, że największy wpływ na prognozowanie miała pozycja mutacji, a następnie nazwa genu. Natomiast długość sekwencji DNA praktycznie nie miała wpływu na działanie modelu. Może to oznaczać, że wykorzystane cechy nie zawierały wystarczającej ilości informacji niezbędnych do dokładnego prognozowania poziomu ekspresji genu.
+
+
+Skuteczność modelu można by poprawić poprzez wykorzystanie większego zbioru danych oraz dokładniejszego opisu sekwencji DNA. Zamiast opierać się wyłącznie na długości sekwencji, można by uwzględnić liczbę poszczególnych nukleotydów lub zakodować całą sekwencję DNA w bardziej zaawansowany sposób. Pomocne mogłoby być również dostosowanie parametrów modelu i zastosowanie walidacji krzyżowej.
+
+W ramach projektu można by również przetestować inne modele regresji. Dobrym wyborem do porównania byłaby regresja liniowa, ponieważ jest prostsza i łatwiejsza do interpretacji. Warto również sprawdzić Gradient Boosting lub XGBoost, które często dają lepsze wyniki w przypadku danych tabelarycznych. Z kolei sieci neuronowe prawdopodobnie nie byłyby dobrym rozwiązaniem ze względu na bardzo małą liczbę obserwacji, co mogłoby doprowadzić do przeuczenia modelu.
+
+Podsumowując, model został wybrany prawidłowo, jednak jego skuteczność okazała się niska. Największym ograniczeniem projektu była niewielka ilość danych. 
+
